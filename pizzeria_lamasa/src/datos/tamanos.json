@@ -1,0 +1,26 @@
+[
+    {
+      "pizzaId": 1,
+      "tamanos": [
+        { "id": "t1", "nombre": "Personal (4 porciones)", "incremento": 0, "descripcion": "Masa tradicional a la piedra." },
+        { "id": "t2", "nombre": "Grande (8 porciones)", "incremento": 60, "descripcion": "Masa tradicional a la piedra." },
+        { "id": "t3", "nombre": "Familiar con Borde Relleno", "incremento": 120, "descripcion": "10 porciones con borde relleno de queso." }
+      ]
+    },
+    {
+      "pizzaId": 2,
+      "tamanos": [
+        { "id": "t4", "nombre": "Personal (4 porciones)", "incremento": 0, "descripcion": "Masa estilo New York (fina y flexible)." },
+        { "id": "t5", "nombre": "Grande (8 porciones)", "incremento": 65, "descripcion": "Masa estilo New York (fina y flexible)." },
+        { "id": "t6", "nombre": "Familiar XXL", "incremento": 110, "descripcion": "12 porciones gigantes, ideal para compartir." }
+      ]
+    },
+    {
+      "pizzaId": 3,
+      "tamanos": [
+        { "id": "t7", "nombre": "Personal (4 porciones)", "incremento": 0, "descripcion": "Masa de masa madre leudada en frío." },
+        { "id": "t8", "nombre": "Grande (8 porciones)", "incremento": 70, "descripcion": "Masa de masa madre leudada en frío." },
+        { "id": "t9", "nombre": "Familiar Borde Parmesano", "incremento": 130, "descripcion": "10 porciones con costra de queso parmesano en los bordes." }
+      ]
+    }
+]
